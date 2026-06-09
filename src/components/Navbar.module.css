@@ -1,0 +1,123 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 64px;
+  background: var(--color-card);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  gap: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.brandIcon {
+  font-size: 22px;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-primary);
+  letter-spacing: -0.2px;
+  white-space: nowrap;
+}
+
+.center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.locationBadge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 14px;
+  background: var(--color-accent-light, #F5EDD0);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-primary);
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-theme="dark"] .locationBadge {
+  background: rgba(168, 134, 0, 0.15);
+  border-color: rgba(168, 134, 0, 0.25);
+}
+
+.locIcon {
+  font-size: 13px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.clockInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+}
+
+.day {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.time {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text-main);
+  letter-spacing: 0.5px;
+  line-height: 1;
+}
+
+.themeBtn {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  transition: background var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.themeBtn:hover {
+  background: var(--color-accent-light, #F5EDD0);
+  border-color: var(--color-primary);
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  .navbar { padding: 0 14px; }
+  .brandName { font-size: 15px; }
+  .clockInfo { display: none; }
+  .locationBadge { max-width: 140px; font-size: 12px; }
+}

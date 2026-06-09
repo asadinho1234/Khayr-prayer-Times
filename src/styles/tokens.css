@@ -1,0 +1,55 @@
+:root {
+  --color-primary: #A88600;
+  --color-primary-hover: #8C7000;
+  --color-accent: #D4B24C;
+  --color-accent-light: #F5EDD0;
+
+  --color-bg: #F8F6F1;
+  --color-card: #FFFFFF;
+  --color-card-warm: #FDFBF7;
+
+  --color-text-main: #2D2D2D;
+  --color-text-secondary: #6B7280;
+  --color-text-muted: #9CA3AF;
+
+  --color-border: #E8E1D4;
+  --color-border-strong: #D4C9B8;
+
+  /* Dark mode overrides */
+  --color-bg-dark: #1A1612;
+  --color-card-dark: #242018;
+  --color-card-dark2: #2E2820;
+  --color-text-dark: #F0EBE0;
+  --color-text-secondary-dark: #A89880;
+  --color-border-dark: #3A3328;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-arabic: 'Amiri', 'Traditional Arabic', serif;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(168, 134, 0, 0.08);
+  --shadow-md: 0 4px 16px rgba(168, 134, 0, 0.10);
+  --shadow-card: 0 2px 12px rgba(45, 45, 45, 0.06);
+
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+}
+
+[data-theme="dark"] {
+  --color-bg: #1A1612;
+  --color-card: #242018;
+  --color-card-warm: #2E2820;
+  --color-text-main: #F0EBE0;
+  --color-text-secondary: #A89880;
+  --color-text-muted: #6B5E4A;
+  --color-border: #3A3328;
+  --color-border-strong: #4A4238;
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
